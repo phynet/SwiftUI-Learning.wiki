@@ -1,1 +1,1 @@
-Welcome to the SwiftUI-Learning wiki!
+I will add info that I need to remember in this wiki.
